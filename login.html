@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermart login</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> 
+
+    <style>
+h1,input{
+    display: inline;
+}
+
+
+input{
+    margin-left: 66%;
+    width: 35%;
+    height: 45px;
+    margin: 10px;
+    
+}
+@media(max-width:480px){
+    input{
+        margin-left: 40px;
+        width: 80%;
+        margin: 25px;
+    }
+}
+
+
+a{
+    margin-left: 32%;
+}
+
+
+ul{
+    background-color: rgb(201, 230, 157);
+    height: 55px;
+    display: flex;
+    list-style-type: none;
+    gap: 55px;
+    padding: 15px;
+    color: rgb(135, 78, 3)
+  
+}
+li:hover{
+    color: black;
+    cursor: pointer;
+}
+
+.login{
+    text-align: center;
+    border: solid;
+    display: inline-block;
+    margin: 15px;   
+    padding: 45px;
+    border-radius: 10px;
+    margin-left: 38%;
+    
+}
+@media(max-width:480px){
+    .login{
+        text-align: center;
+        margin: 0px;
+        padding: 0px;
+        
+    }
+}
+
+
+
+    </style>
+</head>
+<body>
+
+    <div class="header">
+    <nav>
+    <h1>Artly Supermart</h1>
+    <input type="text" class="searchbar" placeholder="search">
+    <a href="login.html" class="btn btn-primary" >Login</a>
+       <b> <ul>
+            <li><a href="index.html"style="color: rgb(135, 78, 3)">Home</a></li>
+            <li><a href="indexabout.html"style="color: rgb(135, 78, 3)">AboutUs</a></li>
+            <li><a href="index2.html"style="color: rgb(135, 78, 3)">Shop</a></li>
+        </ul></b>
+    </nav>
+</div>
+
+    
+<span>        
+        
+    <div class="login">
+        <form>
+    <h1>Login </h1>
+    <br>
+    
+    <input type="text" placeholder="Email or name" style="width: 220px; height: 25px;">
+<br><br>
+    <input type="text" placeholder="password"style="width: 220px; height: 28px;">
+<br><br>
+     
+    <p>Forgot Password?</p>
+<a href="index.html">
+    <button type="button" class="btn btn-primary">  Submit</button>
+    </a>
+    
+</form>
+    </div>
+</span>
+
+</body>
+</html>

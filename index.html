@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Market</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> 
+
+    <style>
+
+h1,input{
+    display: inline;
+}
+
+
+input{
+    margin-left: 66%;
+    width: 35%;
+    height: 45px;
+    margin: 10px;
+    
+}
+
+@media(max-width:480px){
+    input{
+        margin-left: 40px;
+        width: 80%;
+        margin: 25px;
+    }
+}
+
+
+a{
+    margin-left: 32%;
+}
+
+
+
+ul{
+    background-color: rgb(201, 230, 157);
+    height: 55px;
+    display: flex;
+    list-style-type: none;
+    gap: 55px;
+    padding: 15px;
+    color: rgb(135, 78, 3)
+  
+}
+li:hover{
+    color: black;
+    cursor: pointer;
+}
+
+.products{
+    margin: 25px;
+    display: flex;
+    
+    
+}
+@media(max-width:480px){
+    .products{
+       
+        padding: 10px;
+        margin: 10px;
+        text-align: center;
+        
+    }
+}
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 75px;
+    background-color:rgb(208, 229, 184);
+    padding: 15px;
+}
+@media(max-width:480px){
+  .footer{
+    flex-direction: column;
+    text-align: center;
+    
+  }
+}
+
+
+
+    </style>
+</head>
+<body>
+<div class="header">
+    <nav>
+    <h1>Artly Supermart</h1>
+    <input type="text" class="searchbar" placeholder="search">
+    
+    <a href="login.html" class="btn btn-primary" >Login</a>
+       <b> <ul>
+            <li><a href="index.html"style="color: rgb(135, 78, 3)">Home</a></li>
+            <li><a href="indexabout.html"style="color: rgb(135, 78, 3)">AboutUs</a></li>
+            <li><a href="index2.html"style="color: rgb(135, 78, 3)">Shop</a></li>
+        </ul></b>
+    </nav>
+</div>
+
+
+
+
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="sm2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="sm1.png" class="d-block w-100" alt="...">
+    </div>
+    
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+
+<div class="products">
+
+
+<div>
+  <img src="sm3.jpg" class="img-fluid" alt="...">
+  </div>
+  <div>
+  <img src="sm5.jpg" class="img-fluid" alt="...">
+  </div>
+  <div>
+  <img src="sm16.jpeg" class="img-fluid" alt="...">
+  </div>
+  <div>
+  <img src="sm4.jpg" class="img-fluid" alt="...">
+  </div>
+  </div>
+
+
+  <div class="container">
+    <div class="row" style="gap: 4px;">
+
+  
+
+ 
+    <h2 style="margin-top:10px; text-align: center;">Popular Products</h2>
+   
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm7.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"style="text-align: center;">Aachi masla</h5>
+    <p class="card-text"></p>
+    <a href="index1.html" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm8.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"style="text-align: center;">Maggi</h5>
+    <p class="card-text"></p>
+    <a href="index2.html" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm9.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"style="text-align: center;">Nuts & Dryfruits</h5>
+    <p class="card-text"></p>
+    <a href="#" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm10.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="text-align: center;">Washing Powder</h5>
+    <p class="card-text"></p>
+    <a href="index3.html" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm11.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="text-align: center;">Silver</h5>
+    <p class="card-text"></p>
+    <a href="#" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm18.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="text-align: center;">Toys</h5>
+    <p class="card-text"></p>
+    <a href="#" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm17.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="text-align: center;">Stationery</h5>
+    <p class="card-text"></p>
+    <a href="#" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px;">
+  <img src="sm16.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title" style="text-align: center;">Baby care</h5>
+    <p class="card-text"></p>
+    <a href="#" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+
+
+  </div>
+  </div>
+
+
+
+
+  <div class="container">
+    <div class="row" style="gap: 4px;">
+
+  
+
+ 
+    <h2 style="margin-top:16px; text-align: center;">Groceries</h2>
+   
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px; padding: 5px;">
+  <img src="sm12.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"style="text-align: center;">Chia Seeds</h5>
+    <p class="card-text"></p>
+    <a href="indexseeds.html" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px; padding: 5px;">
+  <img src="sm13.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"style="text-align: center;">Flax Seeds</h5>
+    <p class="card-text"></p>
+    <a href="indexseeds1.html" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px; padding: 5px;">
+  <img src="sm14.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"style="text-align: center;">Sabja Seeds</h5>
+    <p class="card-text"></p>
+    <a href="indexseeds.html" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+<div class="card" style="width: 17rem; border: solid; border-radius: 15px; padding: 5px;">
+  <img src="sm15.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"style="text-align: center;">Pumpkin Seeds</h5>
+    <p class="card-text"></p>
+    <a href="indexseeds.html" class="btn btn-primary">Shop now</a>
+  </div>
+</div>
+
+
+</div>
+</div>
+
+
+
+  <footer class="footer">
+    <div>
+      <h3 style="color: rgb(4, 4, 113);">Company</h3>
+      <p>Terms & Conditions</p>
+      <p>Privacy Policy</p>
+      <p>Refund Policy</p>
+      
+      </div>
+
+      <div>
+        <h3 style="color: rgb(4, 4, 113);">Our location</h3>
+        <p>K.K nagar (Madurai)</p>
+        <p>Alangulam(Madurai)</p>
+        <p>B.B kulam(Madurai)</p>
+        <p>Narimade(Madurai)</p>
+      </div>
+      <div>
+        <h3 style="color: rgb(4, 4, 113);">Follow Us</h3>
+        <p>Instagram</p>
+        <p>Facebook</p>
+        <p>Youtube</p>
+        <p>Whatsapp</p>
+      </div>
+  </footer>
+
+
+  <div style="text-align: center;background-color:rgb(208, 229, 184);padding: 10px;">
+  <h6>[@artlysupermart123@gmail.com]</h6>
+</div>
+
+  
+  
+
+  
+  
+
+
+</div>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
